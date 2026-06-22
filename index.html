@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal Portfolio Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav class="navbar">
+        <div class="logo">Royal Portfolio</div>
+
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#todo">To-Do</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Hello, I'm Royal Hadke</h1>
+        <h3>Computer Engineering Student</h3>
+        <p>
+            Passionate about Web Development,
+            JavaScript Applications, Machine Learning
+            and creating interactive user experiences.
+        </p>
+
+        <a href="#projects" class="btn">
+            View Projects
+        </a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+    <h2>About Me</h2>
+
+    <div class="card">
+        <p>
+            I am a Computer Engineering student with strong
+            interest in Front-End Development, JavaScript,
+            Responsive Design and Machine Learning.
+
+            I enjoy building websites, dashboards,
+            automation tools and real-world projects.
+        </p>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+    <h2>My Projects</h2>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <h3>CRM System</h3>
+            <p>
+                Customer Relationship Management system
+                built using Django and PostgreSQL.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Helmet Detection</h3>
+            <p>
+                Machine Learning project for traffic
+                rule violation detection.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>
+                Responsive portfolio built using
+                HTML, CSS and JavaScript.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- TODO APP -->
+<section id="todo" class="section">
+    <h2>To-Do List App</h2>
+
+    <div class="todo-box">
+
+        <div class="todo-input">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter a task..."
+            >
+
+            <button onclick="addTask()">
+                Add Task
+            </button>
+        </div>
+
+        <ul id="taskList"></ul>
+
+    </div>
+</section>
+
+<!-- PRODUCT SECTION -->
+<section id="products" class="section">
+
+    <h2>Product Listing</h2>
+
+    <div class="controls">
+
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Fashion">Fashion</option>
+            <option value="Accessories">Accessories</option>
+        </select>
+
+        <select id="sortOption">
+            <option value="default">Sort By</option>
+            <option value="priceLow">
+                Price Low to High
+            </option>
+            <option value="priceHigh">
+                Price High to Low
+            </option>
+            <option value="rating">
+                Rating
+            </option>
+        </select>
+
+        <button onclick="displayProducts()">
+            Apply
+        </button>
+
+    </div>
+
+    <div id="productContainer"
+         class="product-container">
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+
+    <h2>Contact Me</h2>
+
+    <div class="contact-box">
+
+        <input
+            type="text"
+            placeholder="Your Name"
+        >
+
+        <input
+            type="email"
+            placeholder="Your Email"
+        >
+
+        <textarea
+            rows="5"
+            placeholder="Message">
+        </textarea>
+
+        <button>
+            Send Message
+        </button>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>
+        © 2026 Royal Hadke | Portfolio Project
+    </p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
